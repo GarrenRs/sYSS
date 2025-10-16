@@ -1,0 +1,15 @@
+[info]
+name = "Local Sales & Inventory Pro"
+version = "1.0.0"
+author = "GitHub Copilot"
+description = "A professional offline desktop application for sales and inventory management."
+
+[build]
+script = "main.py"
+includes = ["PyQt6", "sqlite3"]
+packages = ["PyQt6", "sqlite3"]
+
+[files]
+# Add any additional files or directories here
+# e.g. data_files = [("data", ["data/file.txt"])]
+icon = "ui/icons/app_icon.png"
